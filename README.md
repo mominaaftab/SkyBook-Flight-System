@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SkyBook — Flight Booking System
 
 A flight booking web application with ASP.NET Core 8 backend + React frontend + SQLite database.
@@ -127,3 +128,7 @@ The following issues were found and fixed:
 | GET    | /api/admin/users            | List all users (admin)   |
 
 Swagger UI is available at: http://localhost:5000/swagger (while backend is running)
+=======
+# SkyBook-Flight-System
+The proposed web-based flight reservation system named “SkyBook Flight System” is designed to simplify and streamline the process of booking and managing airline flights. The application allows users to create accounts, securely log in, browse available flights, and reserve their desired flights through an intuitive interface. 
+>>>>>>> ad92baf6346ee78425f9244520b6211cb700cee6
